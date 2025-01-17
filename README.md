@@ -1,4 +1,4 @@
-# ToDo Planning
+# Qurbani Laravel App
 
 
 projeye dizinine girip `docker compose up -d` konutunu çalıştırın
