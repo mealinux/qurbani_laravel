@@ -11,7 +11,7 @@ use App\Models\Donation;
 
 class DonationRepository
 {
-    const PAGINATION_COUNT = 2;
+    const PAGINATION_COUNT = 10;
 
     public function __construct(protected Donation $model)
     {}

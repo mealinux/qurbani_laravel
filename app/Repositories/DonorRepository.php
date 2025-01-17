@@ -6,7 +6,7 @@ use App\Models\Donor;
 
 class DonorRepository
 {
-    const PAGINATION_COUNT = 2;
+    const PAGINATION_COUNT = 10;
 
     public function __construct(protected Donor $model)
     {}
