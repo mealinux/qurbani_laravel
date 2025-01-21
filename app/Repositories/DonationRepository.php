@@ -80,9 +80,7 @@ class DonationRepository
     public function filterByPhoneOrName($query, $searchText)
     {
         if (!empty($searchText)) {
-            if (!empty($searchText)) {
-                $query->where('name', 'like', '%' . $searchText . '%');
-            }
+            $query->where('name', 'like', '%' . $searchText . '%');
         }
 
         return $query;
